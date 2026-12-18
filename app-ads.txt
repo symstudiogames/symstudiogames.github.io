@@ -162,3 +162,4 @@ improvedigital.com, 2464, RESELLER
 pokkt.com, 6246, RESELLER, c45702d9311e25fd
 undertone.com, 4108, RESELLER
 undertone.com, 4325, RESELLER
+google.com, pub-6721172055037227, DIRECT, f08c47fec0942fa0
